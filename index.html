@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeaHunter Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }body {
+  background: #050816;
+  color: white;
+  overflow-x: hidden;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0,255,255,0.2);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #3fdfff;
+  text-shadow: 0 0 15px #3fdfff;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 25px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #3fdfff;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 8%;
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop') center/cover;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: 800;
+  color: #3fdfff;
+  text-shadow: 0 0 25px #3fdfff;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 22px;
+  color: #d7faff;
+  margin-bottom: 35px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 35px;
+  border-radius: 15px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 30px rgba(0,255,255,0.8);
+}
+
+section {
+  padding: 90px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 45px;
+  color: #3fdfff;
+  margin-bottom: 60px;
+  text-shadow: 0 0 20px #3fdfff;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(0,255,255,0.2);
+  border-radius: 25px;
+  padding: 30px;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0,255,255,0.08);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 35px rgba(0,255,255,0.3);
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #3fdfff;
+}
+
+.card p {
+  color: #d7faff;
+  line-height: 1.7;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.price-box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 25px;
+  padding: 35px;
+  text-align: center;
+  border: 1px solid rgba(0,255,255,0.2);
+}
+
+.price-box h3 {
+  color: #3fdfff;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.price {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.testimonial {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 25px;
+  border: 1px solid rgba(0,255,255,0.2);
+}
+
+.testimonial p {
+  line-height: 1.8;
+  color: #d7faff;
+}
+
+.rules {
+  background: rgba(255,255,255,0.05);
+  border-radius: 25px;
+  padding: 40px;
+  border: 1px solid rgba(0,255,255,0.2);
+  line-height: 2;
+  color: #d7faff;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: black;
+  border-top: 1px solid rgba(0,255,255,0.2);
+}
+
+footer h2 {
+  color: #3fdfff;
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #c9eaff;
+  margin: 6px 0;
+}
+
+.glow {
+  color: #3fdfff;
+  text-shadow: 0 0 15px #3fdfff;
+}
+
+@media(max-width: 768px) {
+  .hero-content h1 {
+    font-size: 45px;
+  }
+
+  nav {
+    display: none;
+  }
+}
+
+  </style>
+</head>
+<body><header>
+  <div class="logo">⚓ SeaHunter</div>  <nav>
+    <a href="#services">Services</a>
+    <a href="#prices">Prices</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#rules">Rules</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section class="hero">
+  <div class="hero-content">
+    <h1>SEAHUNTER SERVICE</h1>
+    <p>Fast • Trusted • Blox Fruits Service ⚓</p>
+    <a href="https://wa.me/6283139953909" class="btn">ORDER NOW</a>
+  </div>
+</section><section id="services">
+  <h2 class="section-title">⚔️ OUR SERVICES</h2>  <div class="services">
+    <div class="card">
+      <h3>Joki Level</h3>
+      <p>Fast leveling service untuk membantu akun kamu naik level lebih cepat.</p>
+    </div><div class="card">
+  <h3>Raid Service</h3>
+  <p>Bantuan raid dan awaken fruit dengan proses aman dan cepat.</p>
+</div>
+
+<div class="card">
+  <h3>Sea Event</h3>
+  <p>Leviathan, Sea Beast, dan event laut lainnya bersama SeaHunter Crew.</p>
+</div>
+
+<div class="card">
+  <h3>Quest Help</h3>
+  <p>Bantuan CDK, Soul Guitar, fragment farming, dan lainnya.</p>
+</div>
+
+  </div>
+</section><section id="prices">
+  <h2 class="section-title">💎 PRICE LIST</h2>  <div class="pricing">
+    <div class="price-box">
+      <h3>100 Level</h3>
+      <div class="price">Rp5K</div>
+      <p>Fast Grinding</p>
+    </div><div class="price-box">
+  <h3>Raid Service</h3>
+  <div class="price">Rp3K</div>
+  <p>Per Raid</p>
+</div>
+
+<div class="price-box">
+  <h3>Fragment Farm</h3>
+  <div class="price">Rp10K</div>
+  <p>Fast Farming</p>
+</div>
+
+<div class="price-box">
+  <h3>CDK Quest</h3>
+  <div class="price">Rp20K</div>
+  <p>Quest Assistance</p>
+</div>
+
+  </div>
+</section><section id="testimonials">
+  <h2 class="section-title">🔥 TESTIMONIALS</h2>  <div class="testimonials">
+    <div class="testimonial">
+      <p>“Trusted banget, level naik cepat ⚡”</p>
+    </div><div class="testimonial">
+  <p>“Raid selesai dengan aman dan cepat 🔥”</p>
+</div>
+
+<div class="testimonial">
+  <p>“Leviathan hunt nya GG banget 🌊”</p>
+</div>
+
+  </div>
+</section><section id="rules">
+  <h2 class="section-title">📜 RULES</h2>  <div class="rules">
+    <p>✅ No Scam</p>
+    <p>✅ Fast Response</p>
+    <p>✅ Data akun dijaga dengan aman</p>
+    <p>✅ Estimasi sesuai tingkat kesulitan</p>
+    <p>✅ Gunakan backup code hanya jika diperlukan</p>
+    <p>❌ No Refund setelah order selesai</p>
+  </div>
+</section><footer id="contact">
+  <h2>⚓ SeaHunter Service</h2>
+  <p>Roblox Username: class386489</p>
+  <p>Display Name: Aether</p>
+  <p>WhatsApp: 6283139953909</p>
+  <br>
+  <a href="https://wa.me/6283139953909" class="btn">Contact Now</a>
+</footer></body>
+           </html>
